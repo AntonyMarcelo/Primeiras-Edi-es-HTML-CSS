@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    padding: 4px;
+    background: radial-gradient(circle at center, #1e3a8a 0%, #0f172a 70%, #000000 100%);
+
+}
+
+.header-epico {
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.titulo {
+  color: #3b82f6;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #3b82f6, 0 0 20px #2563eb;
+  transition: 0.3s;
+}
+
+.titulo:hover {
+  text-shadow: 0 0 20px #3b82f6, 0 0 40px #2563eb, 0 0 60px #1e40af;
+  transform: scale(1.05);
+}
+
+.header-epico nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.header-epico nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.header-epico nav a:hover {
+  color: #3b82f6;
+  text-shadow: 0 0 10px #3b82f6;
+  transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+nav {
+    background: linear-gradient(90deg, #6d28d9);   
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+
+.Sistema {
+    border: 3px solid rgb(255, 153, 0);
+    background: rgb(12, 12, 12);
+    color: rgb(255, 153, 0);
+    width: 28%;
+    text-align: left;
+    font-family:fantasy;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 1px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.Quadro {
+    border: 7px double rgb(255, 153, 0);
+    background: rgb(0, 0, 0);
+    color: rgb(255, 153, 0);
+    width: 90%;
+    height: 400px;
+    font-family:fantasy;
+    margin-top: 10px;
+    margin-left: 20px;
+
+}
+
+.Diarias {
+    border: 3px solid rgb(255, 223, 78);
+    border-radius: 20px;
+    display: inline-block;
+    width: 35%;
+    height: 50%;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.Diarias:hover {
+    border: 3px solid rgb(255, 216, 40);
+    transform: scale(1.0) rotate(-1deg);
+}
+
+.Semanais {
+    border: 3px solid rgb(255, 223, 78);
+    border-radius: 20px;
+    display: inline-block;
+    width: 35%;
+    height: 50%;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.botao {
+  background: linear-gradient(45deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  width: 10%;
+}
+
+.botao:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  background: linear-gradient(45deg, #2563eb, #3b82f6);
+}
+

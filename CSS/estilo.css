@@ -1,0 +1,137 @@
+body {
+    padding: 0px;
+    margin: 0;
+}
+
+header {
+    padding-top: 1px;
+    padding-bottom: 1px;
+    background-color: rgb(29, 1, 54); 
+    text-align: center; 
+    color: aliceblue;"
+}
+
+nav {
+    background-color: rgb(202, 146, 255);
+    text-align: justify;
+    padding: 10px;
+    
+}
+
+.texto1 {
+    text-align: center;
+    padding: 10px;
+    text-align: justify;
+    width: 30%;
+    border: 2px solid rgba(0, 2, 136, 0.658);
+    border-radius: 5px;   
+}
+
+.botaoSkill {
+    margin-left: 06px;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    color: antiquewhite;
+    background-color: rgb(14, 1, 26);
+    text-decoration: none;
+}
+
+.botaoSkill:hover {
+    background-color: rgb(16, 71, 134);
+    padding: 6px;
+    padding-left: 17px;
+    padding-right: 18px;
+    border-radius: 7px;
+}
+
+img {
+    display: inline-block;
+    margin-left: 40px;
+}
+
+ul {
+    list-style-type: none;
+    margin-left: -20px;
+}
+
+.Status {
+    background: rgb(128, 1, 128);
+    color: antiquewhite;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+.Status:hover {
+    background: rgb(36, 2, 187);
+    color: antiquewhite;
+    text-decoration: none;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.quadro-missoes {
+  background: linear-gradient(145deg, #111827, #1e3a8a);
+  padding: 20px;
+  border-radius: 16px;
+  width: 450px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  font-family: 'Poppins', sans-serif;
+  display: inline-block;
+}
+
+.quadro-missoes h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #38bdf8;
+  text-shadow: 0 0 10px #3b82f6;
+  margin-bottom: 20px;
+}
+
+.quadro-missoes ul {
+  list-style: none;
+  padding: 5px;
+
+}
+
+.missao {
+  display: flex;
+  justify-content: space-between;
+  background: #1f2937;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border-left: 4px solid #3b82f6;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.missao:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(59,130,246,0.5);
+}
+
+.titulo-missao {
+  font-weight: bold;
+}
+
+.recompensa {
+  color: #22d3ee;
+  font-weight: bold;
+  text-shadow: 0 0 5px #22d3ee;
+}
+
+.quadro-missoes.semanais {
+    margin-left: 20px;
+    padding-right: 40px;
+}
+
+.quadro-missoes.semanais .missao {
+  border-left-color: #8b5cf6; /* roxo para diferenciar */
+}
+.quadro-missoes.semanais h2 {
+  color: #a78bfa;
+  text-shadow: 0 0 10px #8b5cf6;
+}
